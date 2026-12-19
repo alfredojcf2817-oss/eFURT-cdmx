@@ -1,2 +1,2 @@
-const API='https://script.google.com/macros/s/AKfycbxDxudQSs3h-UPyWI59t6G8bEnO4EOTwuUSyaFIX-0iwOPYwaYLppJN7q3gyE-GBT-p/exec';
+const API='https://script.google.com/macros/s/AKfycbwEkpPOyOIWXC8aAfZxvjjffBQW4RZBRKd_HVm2EmJfy5rMXNpI3fsW2qdZ1w6gJ2m6/exec';
 const ENTITY='CDMX', DB_NAME='efurt_cdmx';
